@@ -23,7 +23,7 @@ gitSemverPlugin = "0.20.0"
 
 # Gradle dependencies
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinxSerializationJson = "1.13.0"
 okio = "3.18.2"
 ort = "99.3.0"

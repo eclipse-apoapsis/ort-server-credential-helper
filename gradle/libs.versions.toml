@@ -27,7 +27,7 @@ kotlin = "2.5.0"
 kotlinxSerializationJson = "1.13.0"
 okio = "3.18.2"
 ort = "99.3.0"
-mockk = "1.14.12"
+mockk = "1.14.13"
 testcontainers = "2.0.5"
 
 [libraries]

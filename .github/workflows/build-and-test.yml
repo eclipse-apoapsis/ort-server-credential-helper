@@ -15,9 +15,6 @@
 # SPDX-License-Identifier: Apache-2.0
 # License-Filename: LICENSE
 
-# Commitlint configuration.
-# See: https://github.com/conventional-changelog/commitlint/blob/master/docs/reference/rules.md
----
 name: Build and Test
 
 on:
